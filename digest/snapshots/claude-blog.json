@@ -1,6 +1,12 @@
 {
  "ids": [
   "/resources/articles/interactive-connectors-full-tool",
+  "/resources/articles/install-as-app",
+  "/resources/articles/skills-over-mcp-tasks-and-more",
+  "/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+  "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "/resources/articles/enterprise-guide-to-securing-coding-agents",
+  "/resources/articles/introducing-claude-ship",
   "/resources/articles/linked-billing-on-claude-platform",
   "/resources/articles/building-always-on-agents",
   "/resources/articles/claude-tag-guide-for-startups",
@@ -25,5 +31,5 @@
   "/resources/articles/expanding-claude-for-nonprofits",
   "/resources/articles/unified-claude-enterprise"
  ],
- "updatedAt": "2026-11-22T21:02:49.439Z"
+ "updatedAt": "2026-11-29T21:09:48.456Z"
 }

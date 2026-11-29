@@ -5,6 +5,8 @@
   "ai.getvda/traced-claude-format-guard",
   "ai.smithery/huuthangntk-claude-vision-mcp-server",
   "app.agentwright/claude-pricing",
+  "com.ayclaude/marketplace",
+  "com.claude-did-this/access-gateway",
   "com.claude-world/worlds-knowledge",
   "com.claude.platform/docs",
   "com.claudecoworkplugins/directory",
@@ -27,7 +29,6 @@
   "io.github.JSONbored/heyclaude",
   "io.github.KiMiGuel/claude-desktop-bridge",
   "io.github.Kirchlive/github-inside-claude-code",
-  "io.github.Lykhoyda/ask-claude",
   "io.github.NoteSupreme/claude-seo-skills",
   "io.github.NyxToolsDev/claude-memory-manager",
   "io.github.PhoenixFeuer32/claude-context-bridge",
@@ -57,6 +58,7 @@
   "io.github.eoinjordan/gbstudio-claude-mcp",
   "io.github.ericm1018/skillfm-claude-code-token-usage-cost",
   "io.github.fasteningcode/claudetest",
+  "io.github.haithamelmengad/claude-popcorn",
   "io.github.hampsterx/claude-mcp-bridge",
   "io.github.hamza-aziz-ai/codex-claude-council",
   "io.github.johnmci/ClaudeSmalltalk",
@@ -98,10 +100,11 @@
   "io.github.wheelbarrel00/claude-code-usage",
   "io.github.xiaolai/claude-octopus",
   "io.github.xy-claude/brain-core",
+  "io.github.Lykhoyda/ask-claude",
   "io.github.ybin4548/claude-context-sync",
   "net.claudecodemods/mods-registry",
   "one.faf/claude-faf-mcp",
   "online.claudenews/claude-news"
  ],
- "updatedAt": "2026-11-22T21:02:55.846Z"
+ "updatedAt": "2026-11-29T21:09:52.336Z"
 }

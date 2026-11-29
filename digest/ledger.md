@@ -7,23 +7,24 @@
 
 | 원천 | 후보 | 이런 것도 있어요 | 개념 | 마지막 수확 |
 |---|---|---|---|---|
-| cc-changelog | 12 | 0 | 0 | 2026-11-23 |
-| cc-docs-map | 2 | 0 | 0 | 2026-11-23 |
-| anthropic-engineering | 1 | 0 | 0 | 2026-11-23 |
-| anthropic-news | 3 | 0 | 0 | 2026-11-23 |
-| claude-blog | 12 | 0 | 1 | 2026-11-23 |
-| plugins-official | 2 | 2 | 0 | 2026-11-23 |
-| skills | 2 | 0 | 0 | 2026-11-23 |
-| agent-sdk-ts | 10 | 0 | 0 | 2026-11-23 |
-| cc-action | 17 | 0 | 0 | 2026-11-23 |
-| anthropics-new-repos | 0 | 0 | 0 | 2026-11-23 |
-| gh-topic | 23 | 3 | 0 | 2026-11-23 |
-| awesome-cc | 0 | 0 | 0 | 2026-11-23 |
-| mcp-registry | 10 | 1 | 0 | 2026-11-23 |
-| npm | 10 | 0 | 0 | 2026-11-23 |
-| codex | 0 | 0 | 0 | 2026-11-23 |
-| gemini-cli | 0 | 0 | 0 | 2026-11-23 |
-| web | 0 | — | 1 | 2026-11-23 |
+| cc-changelog | 14 | 0 | 0 | 2026-11-30 |
+| cc-docs-map | 18 | 0 | 0 | 2026-11-30 |
+| anthropic-engineering | 2 | 0 | 1 | 2026-11-30 |
+| anthropic-research | 1 | 0 | 0 | 2026-11-30 |
+| anthropic-news | 3 | 0 | 0 | 2026-11-30 |
+| claude-blog | 18 | 0 | 1 | 2026-11-30 |
+| plugins-official | 2 | 2 | 0 | 2026-11-30 |
+| skills | 2 | 0 | 0 | 2026-11-30 |
+| agent-sdk-ts | 12 | 0 | 0 | 2026-11-30 |
+| cc-action | 21 | 0 | 0 | 2026-11-30 |
+| anthropics-new-repos | 0 | 0 | 0 | 2026-11-30 |
+| gh-topic | 23 | 3 | 0 | 2026-11-30 |
+| awesome-cc | 0 | 0 | 0 | 2026-11-30 |
+| mcp-registry | 13 | 1 | 0 | 2026-11-30 |
+| npm | 14 | 0 | 0 | 2026-11-30 |
+| codex | 0 | 0 | 0 | 2026-11-30 |
+| gemini-cli | 0 | 0 | 0 | 2026-11-30 |
+| web | 0 | — | 1 | 2026-11-30 |
 
 ## 원천 정리
 4주마다 소식지 실행이 제안을 적는다 — 4주 동안 「이런 것도 있어요」 0건 · 개념 0건인 커뮤니티 원천(공식은 「공식 변경」으로 늘 값이 있고, 인접은 채점하지 않는다). 바꾸는 것은 사람이다.
@@ -36,3 +37,4 @@
 | 용어 | 층 | 처음 본 날 | 원문 | 원문 날짜 | 근거 등급 |
 |---|---|---|---|---|---|
 | always-on agent(상시 에이전트) | 루프 | 2026-11-16 | https://claude.com/resources/articles/building-always-on-agents | 2026-11-13 | 2 |
+| generator–verifier gap(생성–검증 격차) | 루프 | 2026-11-30 | https://www.anthropic.com/research/migrating-api-to-rust | 2026-11-25 | 2 |

@@ -4,6 +4,7 @@
   "/research/redesigning-source-control",
   "/research/harness-design-long-running-apps",
   "/research/AI-resistant-technical-evaluations",
+  "/research/migrating-api-to-rust",
   "/research/building-strong-safety-evaluations",
   "/research/how-we-contain-claude",
   "/research/april-23-postmortem",
@@ -26,5 +27,5 @@
   "/research/multi-agent-research-system",
   "/research/claude-code-best-practices"
  ],
- "updatedAt": "2026-11-22T21:02:48.546Z"
+ "updatedAt": "2026-11-29T21:09:47.820Z"
 }
