@@ -24,13 +24,15 @@
 | Claude Code 2.1.327 | 구조 | cc-changelog | 9 | 추천 | — | Windows 시작 속도 · `--disallowedTools` 괄호 규칙 수정(plan.md:420) | — | 2026-11-23 |
 | Claude Code 2.1.326 | 구조 | cc-changelog | 9 | 추천 | — | `--allowedTools` 값 경고(plan.md:420) · 훅 exit 127 안내(plan.md:265) | — | 2026-11-23 |
 | Claude Code 2.1.330 | 구조 | cc-changelog | 8 | 추천 | — | SessionStart 환경 변수 수정(plan.md:264·265) · 예약 작업 30일 | — | 2026-11-23 |
+| Claude Code 2.1.332 | 구조 | cc-changelog | 9 | 추천 | — | 훅 출력 폭주 멈춤 · PreToolUse 이유 표시 수정(plan.md:265) · 컴팩션 실패 수정(plan.md:264) | — | 2026-11-30 |
+| Claude Code 2.1.331 | 구조 | cc-changelog | 8 | 추천 | — | 플러그인 부분 설치 수정 · `PermissionDenied` retry 의미 변경(plan.md:265) · Windows 관리 설정 수정 | — | 2026-11-30 |
 
 ## 원천 수확
 개인 원천(`sources.local.json`)만 — 공통 원천의 수확은 공통 소식지 장부 `digest/ledger.md` 에 있다(2026-11-09 의 공통 원천 줄은 두 층으로 나누며 그리로 옮겼다). 고정 점검을 뺀 개인 원천이 4주 동안 추천 0건이면 보고서가 「빼기」를 제안한다.
 
 | 원천 | 후보 | 추천 | 채택 | 마지막 수확 |
 |---|---|---|---|---|
-| pinned | 1 | 0 | 0 | 2026-11-23 |
+| pinned | 1 | 0 | 0 | 2026-11-30 |
 
 ## 개념
 개념은 판정하지 않는다(추천이 아니다). 개념은 공통 소식지에서 온다 — 같은 용어를 다시 올리지 않는 기록은 `digest/ledger.md` 이고, 여기는 소식지 개념마다 「내 환경의 어느 자리」(메모)를 남긴다. 근거 등급: 원문 2 · 해설 글 1 · 검색 요약 · 벤더 글 0(⚠️).
@@ -39,3 +41,4 @@
 |---|---|---|---|---|---|
 | 하네스 엔지니어링 | 하네스 | 2026-11-09 | 원문 미확인(martinfowler.com 차단) | 1 | 증거=피드백 루프 · graph=컨텍스트 구분을 문서에 적을지 |
 | always-on agent(상시 에이전트) | 루프 | 2026-11-16 | https://claude.com/resources/articles/building-always-on-agents | 2 | 하네스 `⏸`(structure.md:169) · 관문 Stop 훅이 「실행 사이에 이어지는 것」 질문을 받음 |
+| generator–verifier gap(생성–검증 격차) | 루프 | 2026-11-30 | https://www.anthropic.com/research/migrating-api-to-rust | 2 | 증거 모듈(verify · final-gate · 관문 Stop 훅)이 「검증기」 자리 |
