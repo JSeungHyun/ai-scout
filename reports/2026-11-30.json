@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "issue": null,
+ "issue": 7,
  "threshold": 5,
  "cap": 7,
  "expect": 35,
