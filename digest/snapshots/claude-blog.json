@@ -1,10 +1,16 @@
 {
  "ids": [
-  "/resources/articles/interactive-connectors-full-tool",
+  "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "/resources/articles/understanding-the-business-value-of-claude-code",
+  "/resources/articles/new-ways-to-build-with-claude-on-aws",
+  "/resources/articles/claude-managed-agents-for-amazon-bedrock",
+  "/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+  "/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "/resources/articles/claude-mythos-5-2-in-aws-govcloud",
   "/resources/articles/install-as-app",
   "/resources/articles/skills-over-mcp-tasks-and-more",
   "/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-  "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "/resources/articles/interactive-connectors-full-tool",
   "/resources/articles/enterprise-guide-to-securing-coding-agents",
   "/resources/articles/introducing-claude-ship",
   "/resources/articles/linked-billing-on-claude-platform",
@@ -31,5 +37,5 @@
   "/resources/articles/expanding-claude-for-nonprofits",
   "/resources/articles/unified-claude-enterprise"
  ],
- "updatedAt": "2026-11-29T21:09:48.456Z"
+ "updatedAt": "2026-12-06T21:09:30.394Z"
 }

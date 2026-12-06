@@ -80,7 +80,6 @@
   "commit-commands",
   "confidence",
   "context7",
-  "convex",
   "crowdsec",
   "crowdstrike-falcon-foundry",
   "crowdstrike-falcon-fusion",
@@ -317,8 +316,9 @@
   "dynatrace",
   "wingspan",
   "amazon-selling-partner",
+  "convex",
   "airwallex-dev",
   "sap-fiori-mcp-server"
  ],
- "updatedAt": "2026-11-29T21:09:48.604Z"
+ "updatedAt": "2026-12-06T21:09:30.584Z"
 }

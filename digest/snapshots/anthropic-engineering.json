@@ -1,18 +1,18 @@
 {
  "ids": [
+  "/research/migrating-api-to-rust",
   "/research/components-of-agent-memory",
   "/research/redesigning-source-control",
-  "/research/harness-design-long-running-apps",
-  "/research/AI-resistant-technical-evaluations",
-  "/research/migrating-api-to-rust",
   "/research/building-strong-safety-evaluations",
   "/research/how-we-contain-claude",
   "/research/april-23-postmortem",
   "/research/managed-agents",
   "/research/claude-code-auto-mode",
+  "/research/harness-design-long-running-apps",
   "/research/eval-awareness-browsecomp",
   "/research/building-c-compiler",
   "/research/infrastructure-noise",
+  "/research/AI-resistant-technical-evaluations",
   "/research/demystifying-evals-for-ai-agents",
   "/research/effective-harnesses-for-long-running-agents",
   "/research/advanced-tool-use",
@@ -27,5 +27,5 @@
   "/research/multi-agent-research-system",
   "/research/claude-code-best-practices"
  ],
- "updatedAt": "2026-11-29T21:09:47.820Z"
+ "updatedAt": "2026-12-06T21:09:29.669Z"
 }

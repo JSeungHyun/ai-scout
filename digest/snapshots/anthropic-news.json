@@ -2,21 +2,24 @@
  "ids": [
   "/news/announcements",
   "/claude-fable-and-mythos-5-2",
-  "/news/public-benefit-fund",
-  "/news/s1-sec",
+  "/news/joint-statement-cryptography",
   "/claude-haiku-5-5",
   "/claude-opus-5-5",
   "/news/features",
+  "/news/joint-statement-post-quantum-cryptography",
+  "/news/security",
   "/news/ipo-close",
   "/news/anthropic-prices-initial-public-offering",
   "/news/roadshow-launch",
   "/news/ai-for-science-expands-foundations-research-institutions",
   "/news/expanding-partnership-gsa",
   "/news/partnerships",
+  "/news/s1-sec",
   "/news/donating-agent-skills-to-the-agentic-ai-foundation",
   "/news/product",
   "/news/open-call-guest-investigators-life-sciences",
   "/news/christopher-stubbs-joins-long-term-benefit-trust",
+  "/news/public-benefit-fund",
   "/news/an-update-on-independent-evaluators",
   "/news/policy",
   "/news/2026-us-midterms",
@@ -24,7 +27,6 @@
   "/news/singapore-office-opening",
   "/news/distillation-defenses",
   "/news/anthropic-cyber-mission",
-  "/news/security",
   "/news/2026-usage-policy-update",
   "/news/genesis-mission-commitment",
   "/news/cyber-verification-program",
@@ -34,5 +36,5 @@
   "/news/accenture-embedded-evaluation",
   "/news/life-sciences-verification-program"
  ],
- "updatedAt": "2026-11-29T21:09:48.152Z"
+ "updatedAt": "2026-12-06T21:09:30.043Z"
 }
