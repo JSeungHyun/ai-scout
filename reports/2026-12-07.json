@@ -1,0 +1,1011 @@
+{
+ "date": "2026-12-07",
+ "issue": null,
+ "threshold": 5,
+ "cap": 7,
+ "expect": 42,
+ "digest": {
+  "date": "2026-12-07",
+  "url": "https://github.com/JSeungHyun/ai-scout/blob/main/digest/2026-12-07.md"
+ },
+ "items": [
+  {
+   "n": 1,
+   "id": "2.1.337",
+   "name": "Claude Code 2.1.337",
+   "kind": "구조",
+   "source": "cc-changelog",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "scores": {
+    "relevance": 3,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:253 · plan.md:264 · plan.md:265 · plan.md:207·218·521 인용 — Windows(Git Bash) 훅 환경에서 긴 Bash 명령이 잘리던 수정과 SessionStart 훅으로 설치한 플러그인의 즉시 로드가 프로필 Windows 11 · 훅 기동 문제에 닿음 · 연결 후보 자리: plan.md:218 plan.md:521 plan.md:207 plan.md:264 plan.md:265 plan.md:253",
+    "evidence": "공식 CHANGELOG 2.1.337 절을 읽음",
+    "cost": "업데이트만",
+    "env": "소식지 os: Windows · macOS · Linux 항목 모두 있음 — Windows 11 정식, 가진 것과 겹치지 않음"
+   },
+   "summary": "Claude Code 2.1.337 — `/plugin install <git 주소>` · 훅의 MCP `built_in` · Windows Git Bash 긴 명령 수정",
+   "why": "Windows 11(주 PC)에서 Git Bash 긴 명령 절단 · 명령이 종료 뒤에도 남는 문제를 고침 — 훅이 Git Bash 로 도는 환경(plan.md:253 is_error 변경, plan.md:264·265 SessionStart 줄과 닿음)",
+   "smallest": "`claude update` 로 2.1.337 이상, 보조 macOS PC 는 같은 판 확인",
+   "pretest": "Windows 에서 긴 Bash 명령(수 KB) 한 번과 SessionStart 훅이 있는 세션을 열어 훅 오류 0 확인",
+   "total": 9
+  },
+  {
+   "n": 2,
+   "id": "2.1.336",
+   "name": "Claude Code 2.1.336",
+   "kind": "구조",
+   "source": "cc-changelog",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "scores": {
+    "relevance": 3,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:264 · plan.md:265 · plan.md:349 · plan.md:353 · plan.md:207 인용 — 플러그인 훅이 /reload-plugins 뒤 사라지던 수정 · Windows Bash 중단 뒤 프로세스 잔존 수정이 harness-kit 훅 · 플러그인 고정과 닿음 · 연결 후보 자리: plan.md:264 plan.md:265 plan.md:349 plan.md:353 plan.md:207",
+    "evidence": "공식 CHANGELOG 2.1.336 절을 읽음",
+    "cost": "업데이트만",
+    "env": "소식지 os: Windows · macOS · Linux 항목 모두 있음 — Windows 11 정식, 가진 것과 겹치지 않음"
+   },
+   "summary": "Claude Code 2.1.336 — 관리 설정에 훅 · 상태줄 · Windows 프로세스 정리 수정 · 컴팩션 포기 안내",
+   "why": "Windows 에서 멈춘 Bash 명령의 자식 프로세스가 남던 것과 플러그인 훅이 /reload-plugins 뒤 사라지던 것을 고침 — 고정 플러그인(superpowers · ponytail)과 관문 Stop 훅 쪽(plan.md:349 `/exec-cycle` 종료 훅 설계)에 영향",
+   "smallest": "`claude update` 로 2.1.336 이상",
+   "pretest": "세션에서 `/reload-plugins` 를 한 번 돌린 뒤 `/hooks` 로 플러그인 훅이 남아 있는지 확인",
+   "total": 9
+  },
+  {
+   "n": 3,
+   "id": "2.1.335",
+   "name": "Claude Code 2.1.335",
+   "kind": "구조",
+   "source": "cc-changelog",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "scores": {
+    "relevance": 3,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:255 · plan.md:207 인용 — Windows 긴 Bash 명령(`disableWindowsBashCommandSplit`)과 `Interrupt` 훅 이벤트 추가가 훅 이벤트 28개 기각 목록(plan.md:265) 재검토 계기, 해당 이벤트 줄은 아직 없음 · 연결 후보 자리: plan.md:255 plan.md:207",
+    "evidence": "공식 CHANGELOG 2.1.335 절을 읽음",
+    "cost": "업데이트만",
+    "env": "소식지 os: Windows · macOS · Linux 항목 모두 있음 — Windows 11 정식, 가진 것과 겹치지 않음"
+   },
+   "summary": "Claude Code 2.1.335 — `Interrupt` 훅 이벤트 · Windows 긴 Bash 명령 · `claude mcp add --web`",
+   "why": "Windows Git Bash 에서 긴 명령이 온전히 전달되거나 거절 메시지가 나오도록 바뀜(Pro · Max) · 새 `Interrupt` 훅 이벤트는 plan.md:265 기각 목록에 없는 이벤트라 검토 대상",
+   "smallest": "`claude update` 로 2.1.335 이상, `Interrupt` 이벤트는 켜지 말고 기각 목록에만 올림",
+   "pretest": "Windows 에서 긴 Bash 명령 하나와 Esc 중단 한 번 뒤 훅 오류 0 확인",
+   "total": 9
+  },
+  {
+   "n": 4,
+   "id": "2.1.334",
+   "name": "Claude Code 2.1.334",
+   "kind": "구조",
+   "source": "cc-changelog",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "scores": {
+    "relevance": 3,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:32·74·162·235·247·261·282·343·347·381 · plan.md:153·198 · plan.md:264·265 · plan.md:73 · plan.md:207 · plan.md:261 인용 — 컴팩션 요약 · SessionStart 훅 누락 수정이 압축 뒤 그래프 카드 재주입 보류(plan.md:264)와 닿음 · 연결 후보 자리: plan.md:207 plan.md:32 plan.md:74 plan.md:162 plan.md:235 plan.md:247 plan.md:261 plan.md:282 plan.md:343 plan.md:347 plan.md:381 structure.md:153 structure.md:198 plan.md:264 plan.md:265 plan.md:73",
+    "evidence": "공식 CHANGELOG 2.1.334 절을 읽음",
+    "cost": "업데이트만",
+    "env": "소식지 os: Windows · macOS · Linux 항목 모두 있음 — Windows 11 정식, 가진 것과 겹치지 않음"
+   },
+   "summary": "Claude Code 2.1.334 — Windows Arm `/desktop` · 플러그인 SessionStart 훅 누락 수정 · 자동 컴팩션 창 설정",
+   "why": "플러그인 SessionStart 훅이 늦게 로드될 때 건너뛰던 것 · /compact 요약 앞에 초안 노트가 남던 것 수정 — 압축 뒤 그래프 카드 · ⏸ 다시 넣기 보류(plan.md:264)와 worktree 설치 줄(plan.md:73)의 전제",
+   "smallest": "`claude update` 로 2.1.334 이상",
+   "pretest": "플러그인 훅이 있는 새 세션에서 `/hooks` 로 SessionStart 훅이 보이는지, 압축 한 번 뒤 요약이 깔끔한지 확인",
+   "total": 9
+  },
+  {
+   "n": 5,
+   "id": "2.1.333",
+   "name": "Claude Code 2.1.333",
+   "kind": "구조",
+   "source": "cc-changelog",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "scores": {
+    "relevance": 3,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:207 · plan.md:255 · plan.md:331 · plan.md:264·265 · plan.md:13·400 · plan.md:218·521 인용 — `asyncRewake` 훅 무한 깨움 상한과 훅 출력 메모리 폭주 수정이 훅 오류 · 에이전트 상한 훅 설계(plan.md:331)와 닿음 · 연결 후보 자리: plan.md:207 plan.md:255 plan.md:331 plan.md:264 plan.md:265 plan.md:13 plan.md:400 plan.md:218 plan.md:521",
+    "evidence": "공식 CHANGELOG 2.1.333 절을 읽음",
+    "cost": "업데이트만",
+    "env": "소식지 os: Windows · macOS · Linux 항목 모두 있음 — Windows 11 정식, 가진 것과 겹치지 않음"
+   },
+   "summary": "Claude Code 2.1.333 — `/code-review` REVIEW.md · 훅 asyncRewake 무한 깨움 상한 · 훅 출력 메모리 폭주 수정",
+   "why": "asyncRewake 훅이 exit 2 로 끝없이 Claude 를 깨우던 것에 8회 상한, 훅 · MCP 출력이 끝없이 나올 때 메모리 폭주 수정 — 키트 Stop · 정책 훅(plan.md:265 이벤트 검토 · plan.md:331 agent-cap)의 안전망",
+   "smallest": "`claude update` 로 2.1.333 이상",
+   "pretest": "정책 훅이 있는 세션에서 훅 출력이 많은 명령 하나를 돌려 메모리 · 훅 오류 확인",
+   "total": 9
+  }
+ ],
+ "nearMiss": [],
+ "seen": [
+  {
+   "id": "/research/measuring-capabilities-pacing-frontier",
+   "name": "연구: 프런티어 속도 조절을 위한 모델 역량 측정(2026-12-04)",
+   "kind": "구조",
+   "source": "anthropic-research",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "정책 글 — 프로필 겪은 문제 · 가진 것과 닿는 자리 없음(해당 줄 없음)",
+    "evidence": "공식 글 원문을 읽음(연구: 프런티어 속도 조절을 위한 모델 역량 측정(2026-12-04))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "사전학습 손실 기반 속도 조절 제안에 대한 Anthropic 의견 — 역량 지표 · 모니터 회피 · AI 연구 가속 병행 추적 제안",
+   "total": 6
+  },
+  {
+   "id": "/research/2026-midterms",
+   "name": "연구: 2026 중간선거 회고(2026-12-03)",
+   "kind": "구조",
+   "source": "anthropic-research",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "선거 회고 — 하네스 문서와 닿는 줄 없음",
+    "evidence": "공식 글 원문을 읽음(연구: 2026 중간선거 회고(2026-12-03))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "선거 기간 Claude 사용 · 선거 관련 악용 대응 회고",
+   "total": 6
+  },
+  {
+   "id": "/research/wellbeing-ai-use",
+   "name": "연구: AI 사용과 웰빙 — Claude 사용자 2,000명(2026-12-02)",
+   "kind": "구조",
+   "source": "anthropic-research",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "웰빙 연구 — 가진 것 · 겪은 문제와 무관",
+    "evidence": "공식 글 원문을 읽음(연구: AI 사용과 웰빙 — Claude 사용자 2,000명(2026-12-02))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "사용자 약 2,000명 설문 · 인터뷰로 본 AI 사용 방식과 웰빙의 관계",
+   "total": 6
+  },
+  {
+   "id": "/news/joint-statement-cryptography",
+   "name": "뉴스: Anthropic · OpenAI 암호 기술 발전 공동 성명(2026-12-05)",
+   "kind": "구조",
+   "source": "anthropic-news",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "암호 성명 — 하네스 · 플러그인과 닿는 줄 없음",
+    "evidence": "공식 글 원문을 읽음(뉴스: Anthropic · OpenAI 암호 기술 발전 공동 성명(2026-12-05))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "미공개 모델 시험 중 각 사가 발견한 암호 수학적 약점을 정부에 알리고 PQC 이전을 앞당김",
+   "total": 6
+  },
+  {
+   "id": "/news/joint-statement-post-quantum-cryptography",
+   "name": "뉴스: 양자 내성 암호 전환 공동 성명(2026-12-02)",
+   "kind": "구조",
+   "source": "anthropic-news",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "PQC 성명 — 겪은 문제와 무관",
+    "evidence": "공식 글 원문을 읽음(뉴스: 양자 내성 암호 전환 공동 성명(2026-12-02))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "9개 기업이 미국 정부의 NIST PQC 표준 전환 권고를 지지",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/understanding-the-business-value-of-claude-code",
+   "name": "블로그: Claude Code 의 업무 가치(2026-12-03)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "후원 연구 — 하네스 도구 · 규칙을 바꿀 내용 없음",
+    "evidence": "공식 글 원문을 읽음(블로그: Claude Code 의 업무 가치(2026-12-03))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "Anthropic 후원 IDC 연구 — 4개 기업 팀의 시간 절감 추정",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "name": "블로그: AWS 에서 Claude 로 만드는 새 방법(2026-12-02)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "AWS 발표 — 프로필 스택에 AWS 없음",
+    "evidence": "공식 글 원문을 읽음(블로그: AWS 에서 Claude 로 만드는 새 방법(2026-12-02))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "re:Invent 발표 — Bedrock 용 Managed Agents 퍼블릭 프리뷰 · AI Factories 온프레미스",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "name": "블로그: Bedrock 용 Claude Managed Agents(2026-12-02)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "Bedrock 서비스 — 가진 것에 Bedrock 없음",
+    "evidence": "공식 글 원문을 읽음(블로그: Bedrock 용 Claude Managed Agents(2026-12-02))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "AWS 거버넌스(IAM · CloudTrail · 암호화) 아래 자율 에이전트를 배포하는 퍼블릭 프리뷰",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "name": "블로그: AWS AI Factories 로 온프레미스 Claude(2026-12-02)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "온프레미스 AWS — 개인 하네스와 무관",
+    "evidence": "공식 글 원문을 읽음(블로그: AWS AI Factories 로 온프레미스 Claude(2026-12-02))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "고객 데이터센터에서 Bedrock 으로 Claude 모델 제공",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "name": "블로그: Team · Enterprise 의 Claude 프로젝트 베타(2026-11-30)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "Team · Enterprise 웹 기능 — 쓰는 CLI 흐름과 무관",
+    "evidence": "공식 글 원문을 읽음(블로그: Team · Enterprise 의 Claude 프로젝트 베타(2026-11-30))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "병렬 스레드로 작업을 나누는 코디네이터 채팅이 있는 새 프로젝트",
+   "total": 6
+  },
+  {
+   "id": "/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "name": "블로그: AWS GovCloud 의 Claude Mythos 5.2(2026-11-30)",
+   "kind": "구조",
+   "source": "claude-blog",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "미국 공공 부문 한정 — 해당 줄 없음",
+    "evidence": "공식 글 원문을 읽음(블로그: AWS GovCloud 의 Claude Mythos 5.2(2026-11-30))",
+    "cost": "읽기만 — 설치 없음",
+    "env": "웹 글이라 OS 무관, 가진 것과 겹침 없음"
+   },
+   "summary": "검증된 미국 공공 부문 보안팀이 GovCloud 의 Bedrock 으로 Mythos 5.2 등을 사이버 방어에 사용",
+   "total": 6
+  },
+  {
+   "id": "v0.3.337",
+   "name": "claude-agent-sdk-typescript v0.3.337",
+   "kind": "구조",
+   "source": "agent-sdk-ts",
+   "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.337",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "plan.md:253 인용(`is_error`) — 하네스는 Claude Code CLI 를 쓰고 Agent SDK 앱을 만들지 않아 「가진 것」과 겹치는 자리 없음 · 연결 후보 자리: plan.md:253",
+    "evidence": "공식 CHANGELOG v0.3.337 절을 읽음",
+    "cost": "패키지 버전 올리기",
+    "env": "소식지 os: 플랫폼 중립 — Windows 11 사용 가능, 가진 것과 겹침 없음"
+   },
+   "summary": "Agent SDK(TypeScript) v0.3.337 — `task_notification` 이유 · 자동 모드 미확인 동작 오류화",
+   "total": 6
+  },
+  {
+   "id": "v0.3.336",
+   "name": "claude-agent-sdk-typescript v0.3.336",
+   "kind": "구조",
+   "source": "agent-sdk-ts",
+   "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.336",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "가진 것 중 Agent SDK 앱 없음 — 해당 줄 없음",
+    "evidence": "공식 CHANGELOG v0.3.336 절을 읽음",
+    "cost": "패키지 버전 올리기",
+    "env": "소식지 os: 플랫폼 중립 — Windows 11 사용 가능, 가진 것과 겹침 없음"
+   },
+   "summary": "Agent SDK(TypeScript) v0.3.336 — Remote Control 업로드 재전송 · `query()` 오류 문구",
+   "total": 6
+  },
+  {
+   "id": "v0.3.335",
+   "name": "claude-agent-sdk-typescript v0.3.335",
+   "kind": "구조",
+   "source": "agent-sdk-ts",
+   "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "SDK 판이라 하네스 Claude Code CLI 쓰임과 무관 — 해당 줄 없음(Interrupt 훅은 2.1.335 쪽에서 봄)",
+    "evidence": "공식 CHANGELOG v0.3.335 절을 읽음",
+    "cost": "패키지 버전 올리기",
+    "env": "소식지 os: 플랫폼 중립 — Windows 11 사용 가능, 가진 것과 겹침 없음"
+   },
+   "summary": "Agent SDK(TypeScript) v0.3.335 — `Interrupt` 훅 이벤트 추가",
+   "total": 6
+  },
+  {
+   "id": "v0.3.334",
+   "name": "claude-agent-sdk-typescript v0.3.334",
+   "kind": "구조",
+   "source": "agent-sdk-ts",
+   "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.334",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "SDK 판 — 자동 컴팩션 400K 변경은 CLI 2.1.334 쪽에서 봄, 해당 줄 없음",
+    "evidence": "공식 CHANGELOG v0.3.334 절을 읽음",
+    "cost": "패키지 버전 올리기",
+    "env": "소식지 os: 플랫폼 중립 — Windows 11 사용 가능, 가진 것과 겹침 없음"
+   },
+   "summary": "Agent SDK(TypeScript) v0.3.334 — 자동 컴팩션 기본 창 약 400K · 새 시작 실패 이유",
+   "total": 6
+  },
+  {
+   "id": "v0.3.333",
+   "name": "claude-agent-sdk-typescript v0.3.333",
+   "kind": "구조",
+   "source": "agent-sdk-ts",
+   "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.333",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 2,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "SDK 호스트 앱용 Breaking — 가진 것에 `mcpServers` 를 넘기는 앱 없음, 해당 줄 없음",
+    "evidence": "공식 CHANGELOG v0.3.333 절을 읽음",
+    "cost": "패키지 버전 올리기",
+    "env": "소식지 os: 플랫폼 중립 — Windows 11 사용 가능, 가진 것과 겹침 없음"
+   },
+   "summary": "Agent SDK(TypeScript) v0.3.333 — Breaking: `mcpServersDelivery` 기본값 변경",
+   "total": 6
+  },
+  {
+   "id": "com.claudeghostwriter/ghost-writer",
+   "name": "com.claudeghostwriter/ghost-writer",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://github.com/simonediroma/claude-ghost-writer",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "집필 플러그인 — 프로필과 무관",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인",
+    "cost": "플러그인 하나 설치",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "저자와 함께 책 한 권을 쓰고 KDP 파일을 만드는 Ghost Writer 플러그인",
+   "total": 5
+  },
+  {
+   "id": "https://github.com/Christian-Katzmann/app-it",
+   "name": "Christian-Katzmann/app-it",
+   "kind": "도구",
+   "source": "awesome-cc",
+   "url": "https://github.com/Christian-Katzmann/app-it",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 2,
+    "env": 0,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "macOS 전용 Dock 앱 래퍼 — 개발 흐름 · 하네스와 닿는 줄 없음",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인",
+    "cost": "마켓플레이스 플러그인 하나",
+    "env": "macOS 전용(README 13) — 주 PC Windows 11 에서 못 씀, 보조 macOS 만"
+   },
+   "summary": "로컬 웹 프로젝트를 macOS Dock 앱(.app)으로 감싸는 플러그인(Windows 는 베타 자매 플러그인)",
+   "total": 4
+  },
+  {
+   "id": "io.github.oneandroid-max/claude-md-start-slimmer",
+   "name": "io.github.oneandroid-max/claude-md-start-slimmer",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://github.com/oneandroid-max/contextguard-mcp",
+   "scores": {
+    "relevance": 1,
+    "evidence": 1,
+    "cost": 2,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "CLAUDE.md 슬림화 — 컨텍스트 관심은 있으나 하네스 문서에 열린 줄 없음, 개인 하네스는 규칙을 직접 관리(해당 줄 없음), 유료 · 외부 `npx`",
+    "evidence": "원본 저장소 README 로 무엇 확인, 절감 수치는 자체 주장",
+    "cost": "`claude mcp add contextguard -- npx -y secondforeman-mcp --mcp` 한 줄",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음",
+    "security": "`npx -y` 로 매번 외부 패키지를 실행하고 `slim --write` 가 파일을 씀(README 34 · 40) · 유료 결제 연동(25)"
+   },
+   "summary": "CLAUDE.md · AGENTS.md 의 시작 토큰 낭비를 감사하고 5KB START.md 를 만드는 MCP · CLI",
+   "total": 3
+  },
+  {
+   "id": "s-hiraoku/claude-harnesses",
+   "name": "s-hiraoku/claude-harnesses",
+   "kind": "도구",
+   "source": "web",
+   "url": "https://github.com/s-hiraoku/claude-harnesses",
+   "scores": {
+    "relevance": 1,
+    "evidence": 1,
+    "cost": 2,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "훅 · 스킬 모음 대체 하네스 — 가진 harness-kit 과 같은 자리를 겹쳐 짓고 과설계 방지에 반함(해당 줄 없음)",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인, 효과 수치 없음",
+    "cost": "마켓플레이스 플러그인 한 줄(팩 단위 선택)",
+    "env": "README 에 OS 언급 없음, 가진 harness-kit 과 겹침",
+    "security": "플러그인 설치가 훅 · 서브에이전트를 사용자 환경에 추가(README 6 · 25~29) · `npx skills add` 로 외부 코드 설치(68)"
+   },
+   "summary": "안전 · 검증 · 리뷰 · TDD · PR 가드 등 장시간 Claude Code 개발용 훅 · 스킬 · 에이전트 팩 모음",
+   "total": 3
+  },
+  {
+   "id": "https://github.com/neuralinitiative/claude-dnd-skill",
+   "name": "neuralinitiative/claude-dnd-skill",
+   "kind": "도구",
+   "source": "awesome-cc",
+   "url": "https://github.com/neuralinitiative/claude-dnd-skill",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "D&D 게임 스킬 — 프로필과 무관",
+    "evidence": "원본 저장소 README 로 용도 확인",
+    "cost": "스킬 설치 + 캠페인 파일",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "D&D 5e 던전 마스터를 Claude Code 안에서 돌리는 스킬(지속 캠페인 · 디스플레이 동반 앱)",
+   "total": 3
+  },
+  {
+   "id": "https://github.com/aklofas/kicad-happy",
+   "name": "aklofas/kicad-happy",
+   "kind": "도구",
+   "source": "awesome-cc",
+   "url": "https://github.com/aklofas/kicad-happy",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "전자 설계 스킬 — 프로필과 무관",
+    "evidence": "원본 저장소 README 로 용도 확인",
+    "cost": "스킬 파일 설치",
+    "env": "Claude Code 는 macOS · Linux 안내(README 158) — Windows 는 Codex 쪽만 안내"
+   },
+   "summary": "KiCad 회로도 · PCB · Gerber 를 AI 가 검토하는 스킬 묶음",
+   "total": 3
+  },
+  {
+   "id": "@workos/skills",
+   "name": "@workos/skills",
+   "kind": "도구",
+   "source": "npm",
+   "url": "https://www.npmjs.com/package/@workos/skills",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "WorkOS 인증 스킬 — 스택 이름 미기재, 해당 줄 없음",
+    "evidence": "npm 레지스트리 항목을 읽음 — WorkOS 제공 스킬 패키지",
+    "cost": "npm 패키지 설치 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "WorkOS 스킬(AuthKit · SSO · Directory Sync · RBAC)",
+   "total": 3
+  },
+  {
+   "id": "@uipath/skills",
+   "name": "@uipath/skills",
+   "kind": "도구",
+   "source": "npm",
+   "url": "https://www.npmjs.com/package/@uipath/skills",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "UiPath RPA 스킬 — 프로필과 무관",
+    "evidence": "npm 레지스트리 항목을 읽음 — UiPath Claude Code 플러그인 배포판",
+    "cost": "npm 패키지 설치 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "UiPath 에이전트 스킬(RPA · UI 자동화 · 코드 에이전트)",
+   "total": 3
+  },
+  {
+   "id": "garrytan/gstack",
+   "name": "garrytan/gstack",
+   "kind": "도구",
+   "source": "gh-topic",
+   "url": "https://github.com/garrytan/gstack",
+   "scores": {
+    "relevance": 1,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "리뷰 · 가드 · 증거 PR 를 갖춘 대체 하네스 — 가진 verify · final-gate · 관문 Stop 훅과 같은 자리를 겹쳐 짓는 것이고 과설계 방지 기준에 반함(해당 줄 없음)",
+    "evidence": "원본 저장소 README 확인, 핵심 수치(78.9% · 98.1%)는 자체 측정",
+    "cost": "clone + setup 스크립트 또는 플러그인 — 파일 여러 개와 Bun 의존성",
+    "env": "OS 언급은 Bun 요구(README 48)뿐, 가진 verify · final-gate 와 겹침",
+    "security": "설치가 `~/.claude/settings.json` 에 훅 3개를 등록(README 61) · 사용자 권한으로 돌고 두 번째 모델 리뷰가 코드를 외부 모델로 보냄(144)"
+   },
+   "summary": "Claude Code 안의 작은 엔지니어링 팀처럼 동작하는 스킬 묶음(리뷰 · QA · PR 증거 · 파괴적 명령 가드)",
+   "total": 2
+  },
+  {
+   "id": "https://github.com/edonadei/caliper",
+   "name": "edonadei/caliper",
+   "kind": "도구",
+   "source": "awesome-cc",
+   "url": "https://github.com/edonadei/caliper",
+   "scores": {
+    "relevance": 1,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "스킬 평가기 — 가진 스킬(verify · final-gate)을 재는 용도는 있으나 문제로 기록된 줄은 없음(해당 줄 없음), 있으면 좋은 수준",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인, 효과 수치는 없음",
+    "cost": "pipx 패키지 + 스킬 + 스펙 파일 작성 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음",
+    "security": "설치(`npx` · `pipx`)가 로컬 코드를 실행하고 `setup:` · `cleanup:` 셸 훅을 돌림(315) · `caliper login chatgpt` 로 로그인 연동(344) · 익명 사용 통계가 있음(346)"
+   },
+   "summary": "스킬이 매번 · 다른 스킬과 경쟁할 때 · 모델 업데이트 뒤에도 작동하는지 재는 평가 도구",
+   "total": 2
+  },
+  {
+   "id": "pingdotgg/t3code",
+   "name": "pingdotgg/t3code",
+   "kind": "도구",
+   "source": "gh-topic",
+   "url": "https://github.com/pingdotgg/t3code",
+   "scores": {
+    "relevance": 0,
+    "evidence": 2,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "여러 에이전트 GUI — 가진 herdr 데스크톱 앱과 같은 자리라 겹침, 해당 줄 없음",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인",
+    "cost": "앱 설치 + 에이전트 로그인 — 새 도구 하나",
+    "env": "세 OS 설치 가능(README 44) — 그러나 가진 herdr 앱과 겹침",
+    "security": "`curl -fsSL https://t3.codes/install.sh | sh` · `irm … | iex` 설치 방식(README 59 · 65) · 로그인된 에이전트를 원격에서 제어(35)"
+   },
+   "summary": "Claude Code · Codex 등 여러 코딩 에이전트를 한 인터페이스(데스크톱 · 웹 · 폰)로 쓰는 MIT 앱",
+   "total": 2
+  },
+  {
+   "id": "https://github.com/santifer/career-ops",
+   "name": "santifer/career-ops",
+   "kind": "도구",
+   "source": "awesome-cc",
+   "url": "https://github.com/santifer/career-ops",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 2,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "구직 도구 — 프로필과 무관",
+    "evidence": "원본 저장소 README 로 용도 확인",
+    "cost": "`npx init` 한 번이나 전역 설치 — 새 의존성",
+    "env": "Windows 설치 FAQ 있음(README 571), 겹침 없음",
+    "security": "`npx` 로 설치 스크립트를 실행(103 · 215) · CV 개인 정보가 AI 제공자로 감(168)"
+   },
+   "summary": "구직 공고를 붙여 넣으면 적합도를 판단하고 CV 를 맞추는 로컬 도구",
+   "total": 2
+  },
+  {
+   "id": "@e2e-dev/acp",
+   "name": "@e2e-dev/acp",
+   "kind": "도구",
+   "source": "npm",
+   "url": "https://www.npmjs.com/package/@e2e-dev/acp",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 0,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "ACP e2e 실행기 — 가진 Playwright MCP 와 용도가 다르고 문제 기록 없음",
+    "evidence": "npm 레지스트리 항목을 읽음 — description 만 읽음",
+    "cost": "npm 패키지 설치 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "Agent Client Protocol 로 쓰던 코딩 에이전트에서 e2e 단계를 실행",
+   "total": 2
+  },
+  {
+   "id": "@deepraxis/cli",
+   "name": "@deepraxis/cli",
+   "kind": "도구",
+   "source": "npm",
+   "url": "https://www.npmjs.com/package/@deepraxis/cli",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 0,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "Praxis 제품 CLI — 프로필과 무관",
+    "evidence": "npm 레지스트리 항목을 읽음 — 한 회사 제품 CLI",
+    "cost": "npm 패키지 설치 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "Praxis(知行云) 공식 CLI — 모델 · 에이전트 · 샌드박스 · 검색 · 데이터",
+   "total": 2
+  },
+  {
+   "id": "agentix-cli",
+   "name": "agentix-cli",
+   "kind": "도구",
+   "source": "npm",
+   "url": "https://www.npmjs.com/package/agentix-cli",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 0,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "채팅 연동 온콜 에이전트 — 가진 herdr 여러 세션과 흐름이 다르고 문제 기록 없음",
+    "evidence": "npm 레지스트리 항목을 읽음 — Telegram · WhatsApp · GitLab 연동까지 쓰는 에이전트 팀 도구",
+    "cost": "npm 패키지 설치 — 새 의존성",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "쓰던 코딩 에이전트를 채팅 · 이슈 · 크론으로 온콜화하는 CLI",
+   "total": 2
+  },
+  {
+   "id": "bd.com.nextjobz/claude-mcp",
+   "name": "bd.com.nextjobz/claude-mcp",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://registry.modelcontextprotocol.io/v0/servers?search=claude&version=latest&limit=100",
+   "scores": {
+    "relevance": 0,
+    "evidence": 0,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "방글라데시 구인 — 프로필과 무관",
+    "evidence": "레지스트리 description 만 있음, 저장소 없음",
+    "cost": "원격 MCP 추가",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "방글라데시 구인 검색 · 지원 MCP",
+   "total": 2
+  },
+  {
+   "id": "com.claudecolombia/comunidad-claude-colombia",
+   "name": "com.claudecolombia/comunidad-claude-colombia",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://registry.modelcontextprotocol.io/v0/servers?search=claude&version=latest&limit=100",
+   "scores": {
+    "relevance": 0,
+    "evidence": 0,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "콜롬비아 커뮤니티 — 프로필과 무관",
+    "evidence": "레지스트리 description 만 있음, 저장소 없음",
+    "cost": "원격 MCP 추가",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "Claude Colombia 커뮤니티 행사 · 영상 MCP",
+   "total": 2
+  },
+  {
+   "id": "com.vritax/claude-directory",
+   "name": "com.vritax/claude-directory",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://registry.modelcontextprotocol.io/v0/servers?search=claude&version=latest&limit=100",
+   "scores": {
+    "relevance": 0,
+    "evidence": 0,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "커넥터 디렉터리 조사 — 프로필과 무관",
+    "evidence": "레지스트리 description 만 있음, 저장소 없음",
+    "cost": "원격 MCP 추가",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "Claude 커넥터 디렉터리의 앱 비교 MCP",
+   "total": 2
+  },
+  {
+   "id": "io.github.Code-Ninety/claude-bedrock-mcp-server",
+   "name": "io.github.Code-Ninety/claude-bedrock-mcp-server",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://github.com/Code-Ninety/claude-bedrock-mcp-server",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 0,
+    "env": 1,
+    "removes": false,
+    "security": false
+   },
+   "reasons": {
+    "relevance": "Bedrock 예산 통제 — 프로필 스택에 AWS 없음",
+    "evidence": "원본 저장소 README 로 무엇 확인, 효과는 자체 설명",
+    "cost": "서버 코드 설치 · 실행 필요",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음"
+   },
+   "summary": "Bedrock 의 Claude 를 비용 한도 · 가드레일 · RAG 평가로 통제하는 MCP 서버",
+   "total": 2
+  },
+  {
+   "id": "io.github.AceDataCloud/mcp-claude",
+   "name": "io.github.AceDataCloud/mcp-claude",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://github.com/AceDataCloud/ClaudeMCP",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "제3자 경유 Claude 호출 — 하네스에 필요한 자리 없음",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인",
+    "cost": "MCP 설정 한 줄 + 외부 서비스 키",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음",
+    "security": "제3자 서비스 API 키를 MCP 설정 env 에 넣음(README 13 · 21)"
+   },
+   "summary": "Ace Data Cloud 경유 Claude Messages · 토큰 계수 MCP",
+   "total": 1
+  },
+  {
+   "id": "io.github.Ashley-Pettit/whatsapp-for-claude",
+   "name": "io.github.Ashley-Pettit/whatsapp-for-claude",
+   "kind": "도구",
+   "source": "mcp-registry",
+   "url": "https://github.com/Ashley-Pettit/whatsapp-for-claude",
+   "scores": {
+    "relevance": 0,
+    "evidence": 1,
+    "cost": 1,
+    "env": 1,
+    "removes": false,
+    "security": true
+   },
+   "reasons": {
+    "relevance": "개인 메신저 연동 — 프로필과 무관",
+    "evidence": "원본 저장소 README 로 무엇 · 설치 확인",
+    "cost": "npx 로그인 + 플러그인 추가",
+    "env": "OS 근거 없음(소식지 os 기준) — 가진 것과는 겹치지 않음",
+    "security": "개인 메시지 읽기 · 전송 권한 + 비공식 라이브러리로 계정 정지 위험(README 11) · `npx` 로 GitHub 코드 실행(27)"
+   },
+   "summary": "개인 WhatsApp 메시지를 읽고 · 검색 · 전송하는 로컬 MCP",
+   "total": 1
+  }
+ ],
+ "rescored": []
+}
