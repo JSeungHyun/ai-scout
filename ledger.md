@@ -31,13 +31,18 @@
 | Claude Code 2.1.335 | 구조 | cc-changelog | 9 | 추천 | — | `Interrupt` 훅 이벤트(plan.md:265 검토) · Windows 긴 Bash 명령 | — | 2026-12-07 |
 | Claude Code 2.1.334 | 구조 | cc-changelog | 9 | 추천 | — | 플러그인 SessionStart 훅 누락 수정 · 컴팩션 요약(plan.md:264) | — | 2026-12-07 |
 | Claude Code 2.1.333 | 구조 | cc-changelog | 9 | 추천 | — | asyncRewake 상한 · 훅 출력 메모리 폭주 수정(plan.md:265·331) | — | 2026-12-07 |
+| Claude Code 2.1.346 | 구조 | cc-changelog | 9 | 추천 | — | Windows PowerShell 5.1 파이프 · 자동 모드가 훅 스크립트 편집 검사(plan.md:265·525) | — | 2026-12-14 |
+| Claude Code 2.1.345 | 구조 | cc-changelog | 9 | 추천 | — | 훅 입력 `model` · 비동기 훅 실패 표시 · SessionStart 가 만든 CLAUDE.md(plan.md:264·265) | — | 2026-12-14 |
+| Claude Code 2.1.341 | 구조 | cc-changelog | 9 | 추천 | — | Windows PreToolUse 훅 역슬래시 규칙 · 플러그인 로딩 속도(plan.md:265) | — | 2026-12-14 |
+| Claude Code 2.1.340 | 구조 | cc-changelog | 9 | 추천 | — | Windows Bash 역슬래시를 Git Bash 에 맞춤 · 훅 기동 속도(plan.md:264·265) | — | 2026-12-14 |
+| Claude Code 2.1.339 | 구조 | cc-changelog | 9 | 추천 | — | 플러그인 즉시 로드 · Windows worktree · 임시 경로 긴 이름(plan.md:73) | — | 2026-12-14 |
 
 ## 원천 수확
 개인 원천(`sources.local.json`)만 — 공통 원천의 수확은 공통 소식지 장부 `digest/ledger.md` 에 있다(2026-11-09 의 공통 원천 줄은 두 층으로 나누며 그리로 옮겼다). 고정 점검을 뺀 개인 원천이 4주 동안 추천 0건이면 보고서가 「빼기」를 제안한다.
 
 | 원천 | 후보 | 추천 | 채택 | 마지막 수확 |
 |---|---|---|---|---|
-| pinned | 1 | 0 | 0 | 2026-12-07 |
+| pinned | 2 | 0 | 0 | 2026-12-14 |
 
 ## 개념
 개념은 판정하지 않는다(추천이 아니다). 개념은 공통 소식지에서 온다 — 같은 용어를 다시 올리지 않는 기록은 `digest/ledger.md` 이고, 여기는 소식지 개념마다 「내 환경의 어느 자리」(메모)를 남긴다. 근거 등급: 원문 2 · 해설 글 1 · 검색 요약 · 벤더 글 0(⚠️).
@@ -47,3 +52,5 @@
 | 하네스 엔지니어링 | 하네스 | 2026-11-09 | 원문 미확인(martinfowler.com 차단) | 1 | 증거=피드백 루프 · graph=컨텍스트 구분을 문서에 적을지 |
 | always-on agent(상시 에이전트) | 루프 | 2026-11-16 | https://claude.com/resources/articles/building-always-on-agents | 2 | 하네스 `⏸`(structure.md:169) · 관문 Stop 훅이 「실행 사이에 이어지는 것」 질문을 받음 |
 | generator–verifier gap(생성–검증 격차) | 루프 | 2026-11-30 | https://www.anthropic.com/research/migrating-api-to-rust | 2 | 증거 모듈(verify · final-gate · 관문 Stop 훅)이 「검증기」 자리 |
+| rule accumulation(규칙 누적) | 하네스 | 2026-12-14 | https://www.anthropic.com/research/multi-agent-governance | 2 | 정본 통합 규칙(plan.md:22) · 기각 목록(plan.md:265)이 규칙 증식을 어떻게 막는지 묻는 자리 |
+| information cascade(정보 폭포) | 루프 | 2026-12-14 | https://www.anthropic.com/research/multi-agent-governance | 2 | 증거 모듈(verify · final-gate · 관문 Stop 훅)이 앞선 주장을 결과로 확인하는 자리 |
