@@ -6,6 +6,7 @@
   "/claude-haiku-5-5",
   "/claude-opus-5-5",
   "/news/features",
+  "/news/risk-report-updates",
   "/news/joint-statement-post-quantum-cryptography",
   "/news/security",
   "/news/ipo-close",
@@ -36,5 +37,5 @@
   "/news/accenture-embedded-evaluation",
   "/news/life-sciences-verification-program"
  ],
- "updatedAt": "2026-12-06T21:09:30.043Z"
+ "updatedAt": "2026-12-13T21:09:28.477Z"
 }

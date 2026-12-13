@@ -1,5 +1,13 @@
 {
  "ids": [
+  "/resources/articles/explore-artifacts",
+  "/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "/resources/articles/claude-duet-waitlist-lifted",
+  "/resources/articles/async-tools",
+  "/resources/articles/microsoft-purview-sensitivity-labels",
+  "/resources/articles/claude-tag-generally-available-in-slack",
+  "/resources/articles/workload-authorization-grant",
+  "/resources/articles/intuit-quickbooks-in-claude",
   "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
   "/resources/articles/understanding-the-business-value-of-claude-code",
   "/resources/articles/new-ways-to-build-with-claude-on-aws",
@@ -37,5 +45,5 @@
   "/resources/articles/expanding-claude-for-nonprofits",
   "/resources/articles/unified-claude-enterprise"
  ],
- "updatedAt": "2026-12-06T21:09:30.394Z"
+ "updatedAt": "2026-12-13T21:09:28.735Z"
 }

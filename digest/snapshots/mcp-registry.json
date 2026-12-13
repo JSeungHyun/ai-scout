@@ -1,5 +1,6 @@
 {
  "ids": [
+  "ai.cmem/claude-mem",
   "ai.getvda/claude-schema-output-agent",
   "ai.getvda/google-sign-in-claude-agent",
   "ai.getvda/traced-claude-format-guard",
@@ -21,6 +22,7 @@
   "com.modevc/chart-claude-vs-chatgpt-leaderboard",
   "com.seoapi/claude",
   "com.vritax/claude-directory",
+  "dev.sclaude/sclaude",
   "io.github.ARAS-Workspace/claude-kvm",
   "io.github.AceDataCloud/mcp-claude",
   "io.github.Alex-Kaff/claude-wrap-mcp",
@@ -33,6 +35,7 @@
   "io.github.HUANGCHIHHUNGLeo/claude-real-video",
   "io.github.IMNMV/clauder",
   "io.github.JSONbored/heyclaude",
+  "io.github.Jerebearz/oura-mcp-for-claude",
   "io.github.KiMiGuel/claude-desktop-bridge",
   "io.github.Kirchlive/github-inside-claude-code",
   "io.github.NoteSupreme/claude-seo-skills",
@@ -114,5 +117,5 @@
   "one.faf/claude-faf-mcp",
   "online.claudenews/claude-news"
  ],
- "updatedAt": "2026-12-06T21:09:36.141Z"
+ "updatedAt": "2026-12-13T21:09:31.780Z"
 }

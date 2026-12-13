@@ -7,23 +7,23 @@
 
 | 원천 | 후보 | 이런 것도 있어요 | 개념 | 마지막 수확 |
 |---|---|---|---|---|
-| cc-changelog | 19 | 0 | 0 | 2026-12-07 |
-| cc-docs-map | 18 | 0 | 0 | 2026-12-07 |
-| anthropic-engineering | 2 | 0 | 1 | 2026-12-07 |
-| anthropic-research | 4 | 0 | 0 | 2026-12-07 |
-| anthropic-news | 5 | 0 | 0 | 2026-12-07 |
-| claude-blog | 24 | 0 | 1 | 2026-12-07 |
-| plugins-official | 2 | 2 | 0 | 2026-12-07 |
-| skills | 3 | 0 | 0 | 2026-12-07 |
-| agent-sdk-ts | 17 | 0 | 0 | 2026-12-07 |
-| cc-action | 27 | 0 | 0 | 2026-12-07 |
-| anthropics-new-repos | 0 | 0 | 0 | 2026-12-07 |
-| gh-topic | 25 | 3 | 0 | 2026-12-07 |
-| awesome-cc | 10 | 1 | 0 | 2026-12-07 |
-| mcp-registry | 21 | 2 | 0 | 2026-12-07 |
-| npm | 19 | 0 | 0 | 2026-12-07 |
-| codex | 0 | 0 | 0 | 2026-12-07 |
-| gemini-cli | 0 | 0 | 0 | 2026-12-07 |
+| cc-changelog | 24 | 0 | 0 | 2026-12-14 |
+| cc-docs-map | 26 | 0 | 0 | 2026-12-14 |
+| anthropic-engineering | 2 | 0 | 1 | 2026-12-14 |
+| anthropic-research | 8 | 0 | 2 | 2026-12-14 |
+| anthropic-news | 6 | 0 | 0 | 2026-12-14 |
+| claude-blog | 32 | 0 | 1 | 2026-12-14 |
+| plugins-official | 2 | 2 | 0 | 2026-12-14 |
+| skills | 3 | 0 | 0 | 2026-12-14 |
+| agent-sdk-ts | 22 | 0 | 0 | 2026-12-14 |
+| cc-action | 29 | 0 | 0 | 2026-12-14 |
+| anthropics-new-repos | 0 | 0 | 0 | 2026-12-14 |
+| gh-topic | 25 | 3 | 0 | 2026-12-14 |
+| awesome-cc | 14 | 2 | 0 | 2026-12-14 |
+| mcp-registry | 24 | 2 | 0 | 2026-12-14 |
+| npm | 22 | 0 | 0 | 2026-12-14 |
+| codex | 0 | 0 | 0 | 2026-12-14 |
+| gemini-cli | 0 | 0 | 0 | 2026-12-14 |
 | web | 1 | — | 1 | 2026-12-07 |
 
 ## 원천 정리
@@ -38,3 +38,5 @@
 |---|---|---|---|---|---|
 | always-on agent(상시 에이전트) | 루프 | 2026-11-16 | https://claude.com/resources/articles/building-always-on-agents | 2026-11-13 | 2 |
 | generator–verifier gap(생성–검증 격차) | 루프 | 2026-11-30 | https://www.anthropic.com/research/migrating-api-to-rust | 2026-11-25 | 2 |
+| rule accumulation(규칙 누적) | 하네스 | 2026-12-14 | https://www.anthropic.com/research/multi-agent-governance | 2026-12-09 | 2 |
+| information cascade(정보 폭포) | 루프 | 2026-12-14 | https://www.anthropic.com/research/multi-agent-governance | 2026-12-09 | 2 |
