@@ -179,7 +179,7 @@ test('DIGEST.md — evidence 의 GitHub 도구 기준(11-09: 20/20 일괄 1)', (
 });
 
 test('DIGEST.md — 검색은 collect 출력 직후 · 장부는 같은 주 재실행이면 바꾼다 · 「이런 것도 있어요」 동점', () => {
-  for (const s of ['collect 출력 직후, 원본 파일을 열기 전에', '같은 주 재실행이면 그 주 값으로 바꾼다', '후보 = candidates + unread', '동점이면 수집 순서(gh-topic 은 별 순)']) dhas(s);
+  for (const s of ['collect 출력 직후, 원본 파일을 열기 전에', '같은 주 재실행이면 그 주 값으로 바꾼다', '후보 = candidates + unread', '동점이면 수집 순서(gh-rising · gh-topic 은 별 순)']) dhas(s);
 });
 
 test('DIGEST.md — 후보 필드가 lib/digest.mjs FIELDS 와 같다(개인 층이 이 이름으로 읽는다)', () => {
@@ -232,4 +232,10 @@ test('날짜는 한국 시간 — 루틴이 월 06:00 KST(일 21:00 UTC)에 돌�
   }
   ghas('월 06:00 KST');
   ghas('`TZ=KST-9`');
+});
+
+test('v0.2.6 — 판 올림은 추천 밖 묶음 · 아깝게 빠진 것은 매주 · 급상승 원천의 별 수는 details 로', () => {
+  for (const s of ['**판 올림은 추천이 아니다**', '`releases`', '--near 3` 은 매주 넣는다', '이번 주 판 (판정 대상 아님)', '추천이 0건이면 판이 있어도 이슈를 만들지 않는다', '`releases` 는 넣지 않는다']) has(s);
+  assert.ok(!md.includes('[--near 3]'), '--near 는 선택이 아니다');
+  for (const s of ['`gh-rising`', '별 N개(수집 시점) · 최근 30일 안에 생김']) dhas(s);
 });

@@ -28,8 +28,9 @@ collect 출력 직후, 원본 파일을 열기 전에 검색한다 — 읽은 �
 ## 3. 원본 읽기
 **후보마다 원본을 읽는다** — 후보 = 공식 · 커뮤니티 새 항목 + 웹 발견. 인접 원천(`group: 인접`)의 새 항목은 읽지 않는다(5 에서 한 줄만).
 - CHANGELOG 절 · 태그 · HEAD: `/tmp/texts/<원천>/<id>.md`. 200줄이 넘는 절은 `grep -niE 'windows|macos|linux|hook|plugin|skill|mcp|permission|security|deprecat|breaking' /tmp/texts/<원천>/<id>.md` 로 먼저 훑은 뒤 전체를 읽는다
-- GitHub 저장소(`gh-topic` · `anthropics-new-repos` · `awesome-cc` · GitHub 웹 발견): `node /tmp/ai-scout/tools/readme.mjs --out /tmp/readme <소유자/저장소> …` 를 한 번 — 저장소마다 `/tmp/readme/<소유자>__<저장소>.md`(배지 · HTML 을 거른 본문 80줄 · OS 행 · 보안 행 — 모두 원본 행 번호 · `.claude-plugin/marketplace.json` 이 있으면 플러그인 훅 `hooks/hooks.json` 유무와 이벤트)가 생긴다. 그 파일을 하나씩 읽는다. OS 근거는 도구 출력의 행 번호 줄 그대로(「12: …」) — 0줄이면 「README 에 OS 언급 없음」(「미확인」이 아니다)
+- GitHub 저장소(`gh-rising` · `gh-topic` · `anthropics-new-repos` · `awesome-cc` · GitHub 웹 발견): `node /tmp/ai-scout/tools/readme.mjs --out /tmp/readme <소유자/저장소> …` 를 한 번 — 저장소마다 `/tmp/readme/<소유자>__<저장소>.md`(배지 · HTML 을 거른 본문 80줄 · OS 행 · 보안 행 — 모두 원본 행 번호 · `.claude-plugin/marketplace.json` 이 있으면 플러그인 훅 `hooks/hooks.json` 유무와 이벤트)가 생긴다. 그 파일을 하나씩 읽는다. OS 근거는 도구 출력의 행 번호 줄 그대로(「12: …」) — 0줄이면 「README 에 OS 언급 없음」(「미확인」이 아니다)
   - details 한 줄 이상은 그 파일의 행 번호 줄을 인용한다(「48: 설치 …」) — 행 번호가 없으면 `tools/digest.mjs` 가 거부한다
+  - `gh-rising`(최근 30일 안에 생겨 별 300 이상 · 별 순)의 새 항목은 collect 출력 `title` 의 별 수를 details 한 줄로 옮긴다 — 「별 N개(수집 시점) · 최근 30일 안에 생김」. 별 수는 관심의 크기일 뿐 근거 점수가 아니다(근거는 지금처럼 README 로)
   - 「보안 행 N개」가 1 이상이면 그 줄들을 보고 ⚠️ 를 정한다 — ⚠️ 면 `security` 에 이유, 아니면 왜 ⚠️ 가 아닌지를 `reasons.security` 에(둘 다 없으면 거부한다)
 - npm: `curl -sSL https://registry.npmjs.org/<이름>/latest` 의 `description` · MCP 레지스트리: 그 항목의 `description` · 페이지 링크: 받아서 제목 · 첫 문단
 - ⛔ 「내용 미확인」으로 사실을 적지 않는다 — 못 읽었으면 `candidates` 가 아니라 `unread` 에 이유와 함께(본문을 받은 항목을 `unread` 로 보내면 `tools/digest.mjs` 가 거부한다)
@@ -76,7 +77,7 @@ collect 출력 직후, 원본 파일을 열기 전에 검색한다 — 읽은 �
 | `os` | OS 근거 | GitHub 저장소는 `tools/readme.mjs` 의 행 번호 줄 그대로 · 0줄이면 「README 에 OS 언급 없음」 · 판 · 문서는 본문 근거 |
 | `security` | ⚠️ 보안 | `false` 또는 이유 — 사용자 권한으로 돈다 · 로그인 공유 · 설치가 설정 · 훅을 바꾼다. README 보안 행이 있는데 `false` 면 `reasons.security` 에 왜 아닌지 |
 
-「이런 것도 있어요」는 도구가 고른다 — `kind: 도구` 중 근거 + 비용 + 범용성 − (⚠️ 이면 2) 순으로 상위 3, 합 4 미만은 올리지 않는다(억지로 채우지 않는다). 동점이면 수집 순서(gh-topic 은 별 순)로 앞선 것.
+「이런 것도 있어요」는 도구가 고른다 — `kind: 도구` 중 근거 + 비용 + 범용성 − (⚠️ 이면 2) 순으로 상위 3, 합 4 미만은 올리지 않는다(억지로 채우지 않는다). 동점이면 수집 순서(gh-rising · gh-topic 은 별 순)로 앞선 것.
 
 ```
 node /tmp/ai-scout/tools/digest.mjs --lines digest/<이번 주>.json --collect /tmp/candidates.json

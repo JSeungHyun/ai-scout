@@ -31,3 +31,12 @@ test('anthropic-news — /news/ 글과 루트 경로 발표(/claude-…)만, 탐
   ].join('\n');
   assert.deepEqual(ids('anthropic-news', html), ['/news/s1-sec', '/claude-fable-and-mythos-5-2', '/news/public-benefit-fund']);
 });
+
+test('gh-rising — 최근 30일 안에 생겨 별 300 이상, 별 순 · 주제 원천보다 앞(겹치면 별 수가 실린 쪽이 남게)', () => {
+  const s = sources.find((x) => x.id === 'gh-rising');
+  assert.ok(s, 'sources.json 에 gh-rising 이 없다');
+  for (const part of ['created:%3E%3D{since-23}', 'stars:%3E%3D300', 'sort=stars']) assert.ok(s.url.includes(part), `url 에 ${part} 가 없다`);
+  assert.equal(s.stars, 'items[].stargazers_count');
+  assert.ok(s.firstRun > 0 && s.firstRun <= 10, '첫 실행에 쏟아지지 않게');
+  assert.ok(sources.indexOf(s) < sources.findIndex((x) => x.id === 'gh-topic'));
+});

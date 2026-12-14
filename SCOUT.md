@@ -73,6 +73,8 @@ node /tmp/ai-scout/tools/collect.mjs --sources sources.local.json --snapshots sn
 
 관련성 2 이상만 추천에 오른다 — 관련성 0 · 1 은 다른 점수가 높아도 「있으면 좋다」 수준이다(`select.mjs` 가 막는다. 공식 판은 근거 · 비용 · 환경만으로 6 이라 관련성 문턱이 없으면 합계 문턱이 일하지 않는다). 관련성 0 은 「아깝게 빠진 것」에도 가지 않는다.
 
+**판 올림은 추천이 아니다** — 소식지가 CHANGELOG 절(`lines`)을 실은 후보(CLI · SDK 판)는 문턱과 관련성을 넘어도 `select.mjs` 가 추천 대신 보고서 JSON 의 `releases`(「이번 주 판 — 확인할 것만」)에 넣는다. 번호 · 상한 · 판정 줄 · 장부 밖이다. 판은 어차피 깔리므로 추천 자리는 도구 · 글 · 개인 원천에 쓴다(12-14: 6주 동안 추천이 모두 CLI 판이었다). 채점은 지금처럼 한다 — `why` 에 왜 봐야 하는지, `smallest` 에 깔린 뒤 확인할 것 한 가지를 쓴다.
+
 `/tmp/scores.json` 에 장부로 뺀 것 · 읽기 실패를 제외한 **후보 전부**를 쓴다 — 관련성 0 도 넣고, 여러 후보를 한 항목으로 묶지 않는다. 항목마다 근거 한 줄씩:
 ```
 [{ "id": "<소식지 후보 id 또는 개인 원천 항목 id>", "name": "이름", "kind": "도구|구조", "source": "<원천 id 또는 web>", "url": "<출처>",
@@ -81,10 +83,10 @@ node /tmp/ai-scout/tools/collect.mjs --sources sources.local.json --snapshots sn
    "summary": "무엇 한 줄", "why": "왜 나에게(관련성 2 이상만)", "smallest": "가장 작은 도입(〃)", "pretest": "사전 시험 방법(〃)" }]
 ```
 ```
-node /tmp/ai-scout/tools/select.mjs /tmp/scores.json --digest <소식지 JSON> --links /tmp/links.json --threshold <문턱> --cap 7 --expect <scores.json 에 넣어야 할 수> --date $(TZ=KST-9 date +%F) --out reports/$(TZ=KST-9 date +%F).json [--near 3]
+node /tmp/ai-scout/tools/select.mjs /tmp/scores.json --digest <소식지 JSON> --links /tmp/links.json --threshold <문턱> --cap 7 --expect <scores.json 에 넣어야 할 수> --date $(TZ=KST-9 date +%F) --out reports/$(TZ=KST-9 date +%F).json --near 3
 ```
 - `--expect` 수 = 소식지 후보 수 − 장부로 뺀 수 + 개인 원천 새것 − 개인 원천 읽기 실패 — 3 · 4 · 5 에서 센 값으로 넣는다(scores.json 을 센 값이 아니다). 어긋나면 select 가 scores.json 에 없는 소식지 후보 id 를 보여 준다
-- `--near 3` 은 `reports/*.json` 이 2개 미만일 때만(처음 2회)
+- `--near 3` 은 매주 넣는다 — 관련성 1 이라 추천에 못 든 것 중 위 3개를 「아깝게 빠진 것」으로 보여 준다(12-14: 처음 2회만 켰더니 그 뒤로 관련성 1 은 「본 것」 수십 줄에 묻혔다)
 - 실패하면(범위 밖 점수 · 소식지와 다른 근거 · 비용 · 보안 · 숫자 아닌 문턱 · 항목 수가 `--expect` 와 다름 · 연결 후보 인용 없음 · 같은 관련성 이유 · 관련성 2 이상인데 why · smallest · pretest 없음) 메시지대로 고친다 — 소식지가 이번 주 것이 아니라는 실패는 고치지 말고 3 대로 알리고 멈춘다. 그 밖에는 메시지대로 고쳐 다시 돌린다 — 성공하기 전에는 `reports/` 에 아무것도 생기지 않는다
 - **재채점**: select 가 성공한 뒤 점수를 고치려면 그 항목에 `"rescore": "이유"` 를 넣고 같은 명령을 다시 돌린다 — select 가 첫 결과와 비교해 이유 없는 변경은 거부하고, 전 · 후 · 이유를 보고서 「재채점」 절에 남긴다. ⛔ `reports/$(TZ=KST-9 date +%F).json` 을 지우거나 옮기지 않는다
 
@@ -106,9 +108,9 @@ node /tmp/ai-scout/tools/select.mjs /tmp/scores.json --digest <소식지 JSON> -
 ```
 node /tmp/ai-scout/tools/report.mjs reports/$(TZ=KST-9 date +%F).json --notes /tmp/notes.md > reports/$(TZ=KST-9 date +%F).md
 ```
-- 머리(소식지 링크 · 채점 수 · 문턱)와 추천 · 아깝게 빠진 것 · 본 것 · 재채점 절은 도구가 보고서 JSON 에서 만든다 — md 에 손으로 옮기거나 고치지 않는다(점수를 고칠 것이면 5 의 재채점으로)
+- 머리(소식지 링크 · 채점 수 · 문턱)와 추천 · 이번 주 판 · 아깝게 빠진 것 · 본 것 · 재채점 절은 도구가 보고서 JSON 에서 만든다 — md 에 손으로 옮기거나 고치지 않는다(점수를 고칠 것이면 5 의 재채점으로)
 
-장부: 추천 항목을 판정 표에 판정 「추천」 · 점수 · 마지막 확인 오늘로 더하고(이미 있으면 그 줄을 고친다), 원천 수확 표(개인 원천만 — 공통 원천은 공통 층이 `digest/ledger.md` 에 적는다)의 「후보 · 추천」을 원천별로 더한다(「채택」은 2-7 대로 다시 센다). 5-1 의 개념은 「개념」 표에 한 줄씩 더한다(처음 본 날 = 오늘 · 메모 = 내 환경의 어느 자리).
+장부: 추천 항목(`items` — `releases` 는 넣지 않는다)을 판정 표에 판정 「추천」 · 점수 · 마지막 확인 오늘로 더하고(이미 있으면 그 줄을 고친다), 원천 수확 표(개인 원천만 — 공통 원천은 공통 층이 `digest/ledger.md` 에 적는다)의 「후보 · 추천」을 원천별로 더한다(「채택」은 2-7 대로 다시 센다). 5-1 의 개념은 「개념」 표에 한 줄씩 더한다(처음 본 날 = 오늘 · 메모 = 내 환경의 어느 자리).
 
 커밋 · push:
 ```
@@ -123,6 +125,8 @@ git add reports ledger.md snapshots && git commit -m "scout: $(TZ=KST-9 date +%F
 1. (9점) 이름 — 무엇 한 줄
    왜 나에게 · 가장 작은 도입 · ⚠️ 보안(있으면) · 출처
 2. …
+이번 주 판 (판정 대상 아님):                 ← releases 가 있을 때만
+- (9점) 이름 — 확인할 것
 아깝게 빠진 것: (4점) … · (4점) …          ← nearMiss 가 있을 때만
 이번 주 개념 (판정 대상 아님):               ← 5-1 에 개념이 있을 때만
 - 용어 — 내 환경의 어느 자리 · 근거 등급 · 링크
@@ -132,7 +136,7 @@ git add reports ledger.md snapshots && git commit -m "scout: $(TZ=KST-9 date +%F
 소식지: <소식지 JSON 의 url>
 ```
 - 점수 「(N점)」은 보고서 JSON 의 `total` 그대로다. ⚠️ 보안 표시는 묶음 줄에서도 빠뜨리지 않는다(「아깝게 빠진 것」 한 줄 등)
-- 개념 목록은 보고서 「이번 주 개념」과 같은 것이고 판정 줄 대상이 아니다 — 번호를 도구 추천과 섞지 않는다(`-` 로 적는다)
+- 개념 목록 · 「이번 주 판」은 보고서의 같은 절과 같은 것이고 판정 줄 대상이 아니다 — 번호를 도구 추천과 섞지 않는다(`-` 로 적는다). 추천이 0건이면 판이 있어도 이슈를 만들지 않는다(보고서에만)
 - 이슈의 `<보고서 링크>` 도 8 과 같은 절대 주소다 — 상대 경로는 이슈에서 열리지 않는다
 - 판정 줄 형식은 `<번호> <채택|기각|보류|도입>[: 이유]` — 번호는 `reports/<오늘>.json` 의 `n` 이다. 만든 이슈 번호를 `reports/<오늘>.json` 의 `"issue"` 에 넣고, `scout: <오늘> 이슈 #<번호>` 로 6 과 같은 방법으로 커밋 · push 한다
 

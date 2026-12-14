@@ -179,3 +179,19 @@ test('writeTexts — 본문이 있는 새 항목마다 <원천>/<id>.md (Read �
   assert.equal(existsSync(join(dir, 'cc', 'none.md')), false);
   assert.equal(existsSync(join(dir, 'cc', 'empty.md')), false);
 });
+
+test('url 의 {since-N} 은 since 에서 N일 더 앞 — 급상승 원천의 「최근 30일 안에 생긴 저장소」 창', async () => {
+  const calls = [];
+  const src = { id: 'r', group: '커뮤니티', kind: 'json', url: 'https://api.example/search?q=created:%3E%3D{since-23}+pushed:%3E{since}', path: 'items[].n' };
+  const r = await collect({ sources: [src], snapshotsDir: tmp(), since: '2026-12-07', run: fakeRun({ 'created:': '{"items":[]}' }, calls) });
+  assert.ok(calls[0][1].some((a) => a.includes('created:%3E%3D2026-11-14+pushed:%3E2026-12-07')), calls[0][1].join(' '));
+  assert.equal(r.sources[0].ok, true, '{since-N} 기간 원천도 0개가 정상이다');
+});
+
+test('같은 id 가 두 원천에 걸리면 앞 원천만 새것 — 소식지 검사가 겹친 id 를 거부한다(급상승 · 주제 원천이 같은 저장소를 낸다)', async () => {
+  const a = { id: 'rising', group: '커뮤니티', kind: 'json', url: 'https://a.example/s', path: 'items[].n', firstRun: 9 };
+  const b = { id: 'topic', group: '커뮤니티', kind: 'json', url: 'https://b.example/s', path: 'items[].n', firstRun: 9 };
+  const run = fakeRun({ 'a.example': '{"items":[{"n":"o/x"},{"n":"o/y"}]}', 'b.example': '{"items":[{"n":"o/y"},{"n":"o/z"}]}' });
+  const r = await collect({ sources: [a, b], snapshotsDir: tmp(), since: '2026-12-07', run });
+  assert.deepEqual(r.sources.map((s) => s.newItems.map((i) => i.id)), [['o/x', 'o/y'], ['o/z']]);
+});

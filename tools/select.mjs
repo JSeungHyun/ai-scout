@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 선택: node tools/select.mjs <scores.json> --digest <소식지 JSON> --links <link.mjs 출력> --date YYYY-MM-DD --expect N --out <reports/날짜.json> [--threshold 5] [--cap 7] [--near 0]
-// 성공해야 --out 에 보고서 JSON { date, issue: null, threshold, cap, expect, digest, items, nearMiss, seen, rescored } 를 쓴다
+// 성공해야 --out 에 보고서 JSON { date, issue: null, threshold, cap, expect, digest, items, releases, nearMiss, seen, rescored } 를 쓴다
 // --out 이 이미 있으면 첫 결과로 보고, 바뀐 점수에는 rescore 이유를 요구한다
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
@@ -29,7 +29,7 @@ try {
   const prev = existsSync(a.out) ? read(a.out) : undefined;
   const r = select(read(file), { threshold, cap, near, expect, digest, links, prev });
   writeFileSync(a.out, `${JSON.stringify({ date: a.date, issue: null, threshold, cap, expect, digest: { date: digest.date, url: digest.url }, ...r }, null, 1)}\n`);
-  process.stdout.write(`추천 ${r.items.length} · 아깝게 ${r.nearMiss.length} · 본 것 ${r.seen.length} · 재채점 ${r.rescored.length} → ${a.out}\n`);
+  process.stdout.write(`추천 ${r.items.length} · 판 ${r.releases.length} · 아깝게 ${r.nearMiss.length} · 본 것 ${r.seen.length} · 재채점 ${r.rescored.length} → ${a.out}\n`);
 } catch (e) {
   process.stderr.write(`${e.message}\n`);
   process.exit(1);

@@ -59,3 +59,15 @@ test('report.mjs — 점수 절 뒤에 --notes 를 붙여 stdout 으로', () => 
   assert.equal(out.stdout, renderReport(report(), '## 이번 주 개념 (0건)\n없음\n'));
   assert.ok(out.stdout.endsWith('## 이번 주 개념 (0건)\n없음\n'));
 });
+
+test('renderReport — 판 묶음은 추천 뒤에 한 줄씩, 채점 수에 들어간다 · 없으면 절도 없다', () => {
+  const digest = { candidates: [{ id: 'v', evidence: 2, cost: 2, security: false, lines: ['3: x'] }] };
+  const md = renderReport(report([e('a', [4, 2, 2, 1]), e('v', [3, 2, 2, 2])], { digest }));
+  assert.match(md, /채점 2개/);
+  assert.ok(md.includes('## 이번 주 추천 (1건)'));
+  assert.ok(md.includes('\n## 이번 주 판 — 확인할 것만 (1건)\n- (9점) V — 무엇 v · 왜 나에게: 왜 · 확인할 것: 작게 · 사전 시험: 시험 · https://github.com/o/v\n'), md);
+  assert.ok(md.indexOf('## 이번 주 판') < md.indexOf('## 본 것'));
+  assert.ok(!renderReport(report()).includes('## 이번 주 판'));
+  const { releases, ...old } = report();
+  assert.doesNotThrow(() => renderReport(old), 'releases 가 없는 옛 보고서 JSON 도 그린다');
+});

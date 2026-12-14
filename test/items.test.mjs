@@ -59,3 +59,10 @@ test('versionSection — 그 판의 제목부터 같거나 높은 단계 제목 
 test('versionSection — 판을 모르면(HEAD) 첫 절', () => {
   assert.deepEqual(versionSection('# Changelog\r\n\r\n## 5.4.0\r\n- 새것\r\n## 5.3.0\r\n- 옛것\r\n'), { text: '- 새것', lines: ['4: - 새것'] });
 });
+
+test('json 원천의 stars 경로 — 별 수를 항목과 제목에 싣는다(소식지가 급상승 근거로 쓴다)', () => {
+  const body = JSON.stringify({ items: [{ full_name: 'o/a', stargazers_count: 1200 }, { full_name: 'o/b', stargazers_count: 0 }] });
+  const src = { kind: 'json', path: 'items[].full_name', stars: 'items[].stargazers_count' };
+  assert.deepEqual(extractItems(src, body), [{ id: 'o/a', title: 'o/a (★1200)', stars: 1200 }, { id: 'o/b', title: 'o/b (★0)', stars: 0 }]);
+  assert.deepEqual(extractItems({ kind: 'json', path: 'items[].full_name' }, body), [{ id: 'o/a', title: 'o/a' }, { id: 'o/b', title: 'o/b' }]);
+});

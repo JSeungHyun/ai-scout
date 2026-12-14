@@ -163,3 +163,20 @@ test('select.mjs — --out 이 이미 있으면 첫 결과로 보고, 이유 없
   assert.equal(run().status, 0);
   assert.deepEqual(JSON.parse(readFileSync(out, 'utf8')).rescored.map((x) => [x.before.total, x.after.total]), [[7, 6]]);
 });
+
+test('판 올림(소식지 후보에 CHANGELOG 절 lines 가 있는 것)은 추천이 아니라 releases 묶음으로 — 상한 자리를 쓰지 않는다 (12-14: 6주 추천이 모두 CLI 판)', () => {
+  const c = (id, lines) => ({ id, evidence: 2, cost: 2, security: false, ...(lines && { lines }) });
+  const digest = { candidates: [c('v1', ['3: - Fixed x']), c('v2', ['9: - Added y']), c('tool'), c('doc', [])] };
+  const r = select([entry('v1', 9, 3), entry('v2', 5, 1), entry('tool', 8, 2), entry('doc', 7, 2)], { threshold: 5, cap: 1, near: 3, digest });
+  assert.deepEqual(r.items.map((i) => [i.n, i.id]), [[1, 'tool']]);
+  assert.deepEqual(r.releases.map((i) => i.id), ['v1']);
+  assert.deepEqual(r.nearMiss.map((i) => i.id), ['v2'], '관련성이 낮은 판은 지금처럼 아깝게 · 본 것으로');
+  assert.deepEqual(r.seen.map((i) => i.id), ['doc'], '상한에 잘린 것은 본 것에');
+  assert.deepEqual(select([entry('v1', 9, 3)], { threshold: 5 }).releases, [], '소식지 없이 부르면 판을 모른다');
+});
+
+test('rescore — 판 묶음에 든 항목의 점수를 바꿔도 이유를 요구한다', () => {
+  const digest = { candidates: [{ id: 'v1', evidence: 2, cost: 2, security: false, lines: ['3: x'] }] };
+  const first = { ...select([entry('v1', 8, 4)], { digest }), rescored: [] };
+  assert.throws(() => select([entry('v1', 6, 2)], { digest, prev: first }), /v1: .*rescore/);
+});

@@ -10,6 +10,7 @@
   { "id": "agent-sdk-ts", "group": "공식", "kind": "git-tags", "repo": "https://github.com/anthropics/claude-agent-sdk-typescript", "tagPattern": "^v\\d+\\.\\d+\\.\\d+$", "firstRun": 1 },
   { "id": "cc-action", "group": "공식", "kind": "git-tags", "repo": "https://github.com/anthropics/claude-code-action", "tagPattern": "^v\\d+\\.\\d+\\.\\d+$", "firstRun": 1 },
   { "id": "anthropics-new-repos", "group": "공식", "kind": "json", "url": "https://api.github.com/search/repositories?q=org:anthropics+created:%3E%3D{since}&sort=updated&per_page=20", "path": "items[].full_name", "firstRun": 20 },
+  { "id": "gh-rising", "group": "커뮤니티", "kind": "json", "url": "https://api.github.com/search/repositories?q=claude+OR+mcp+OR+agent+in:name,description,topics+created:%3E%3D{since-23}+stars:%3E%3D300&sort=stars&per_page=20", "path": "items[].full_name", "stars": "items[].stargazers_count", "firstRun": 8 },
   { "id": "gh-topic", "group": "커뮤니티", "kind": "json", "url": "https://api.github.com/search/repositories?q=topic:claude-code+pushed:%3E%3D{since}&sort=stars&per_page=20", "path": "items[].full_name", "firstRun": 20 },
   { "id": "awesome-cc", "group": "커뮤니티", "kind": "lines", "url": "https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/README.md", "pattern": "\\]\\((https://github\\.com/[^)\\s]+)\\)" },
   { "id": "mcp-registry", "group": "커뮤니티", "kind": "json", "url": "https://registry.modelcontextprotocol.io/v0/servers?search=claude&version=latest&limit=100", "path": "servers[].server.name" },
