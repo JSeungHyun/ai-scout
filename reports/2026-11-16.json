@@ -1,6 +1,7 @@
 {
  "date": "2026-11-16",
  "issue": 3,
+ "closed": true,
  "threshold": 5,
  "cap": 7,
  "expect": 34,
