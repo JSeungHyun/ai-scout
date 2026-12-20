@@ -27,6 +27,9 @@
   "https://code.claude.com/docs/en/routines.md",
   "https://code.claude.com/docs/en/desktop-quickstart.md",
   "https://code.claude.com/docs/en/desktop.md",
+  "https://code.claude.com/docs/en/desktop-ssh.md",
+  "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md",
+  "https://code.claude.com/docs/en/desktop-ssh-admin.md",
   "https://code.claude.com/docs/en/desktop-linux.md",
   "https://code.claude.com/docs/en/desktop-wsl.md",
   "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
@@ -154,7 +157,6 @@
   "https://code.claude.com/docs/en/data-usage.md",
   "https://code.claude.com/docs/en/zero-data-retention.md",
   "https://code.claude.com/docs/en/hipaa-setup.md",
-  "https://code.claude.com/docs/en/communications-kit.md",
   "https://code.claude.com/docs/en/champion-kit.md",
   "https://code.claude.com/docs/en/settings.md",
   "https://code.claude.com/docs/en/settings-reference.md",
@@ -175,6 +177,14 @@
   "https://code.claude.com/docs/en/self-hosted-environments-testing.md",
   "https://code.claude.com/docs/en/self-hosted-environments-reference.md",
   "https://code.claude.com/docs/en/self-hosted-environments-identity.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md",
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md",
   "https://code.claude.com/docs/en/model-config.md",
   "https://code.claude.com/docs/en/fast-mode.md",
   "https://code.claude.com/docs/en/advisor.md",
@@ -228,6 +238,7 @@
   "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview.md",
   "https://code.claude.com/docs/en/agent-sdk/python.md",
   "https://code.claude.com/docs/en/legal-and-compliance.md",
+  "https://code.claude.com/docs/en/communications-kit.md",
   "https://code.claude.com/docs/en/slack.md",
   "https://code.claude.com/docs/en/whats-new/index.md",
   "https://code.claude.com/docs/en/whats-new/2026-w37.md",
@@ -255,5 +266,5 @@
   "https://code.claude.com/docs/en/whats-new/2026-w14.md",
   "https://code.claude.com/docs/en/whats-new/2026-w13.md"
  ],
- "updatedAt": "2026-12-13T21:09:27.791Z"
+ "updatedAt": "2026-12-20T21:09:19.070Z"
 }

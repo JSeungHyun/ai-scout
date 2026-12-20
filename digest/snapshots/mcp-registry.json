@@ -27,6 +27,7 @@
   "io.github.AceDataCloud/mcp-claude",
   "io.github.Alex-Kaff/claude-wrap-mcp",
   "io.github.Ashley-Pettit/whatsapp-for-claude",
+  "io.github.BeatAPI/claude-opus-5-6-mcp",
   "io.github.BlackFoil/claude-token-saver-mcp",
   "io.github.Cavinooo/claude-find",
   "io.github.Code-Ninety/claude-bedrock-mcp-server",
@@ -43,6 +44,7 @@
   "io.github.PhoenixFeuer32/claude-context-bridge",
   "io.github.Red-Center-Studio/webdesk-claude",
   "io.github.Sisuthros/claude-amplifier",
+  "io.github.Sp0ck0x/claude-classic-outlook",
   "io.github.TonySimonovsky/claude-code-conversation-search-mcp",
   "io.github.UmarMuhammad18/aseprite-claude-connector",
   "io.github.Vasilispapg/claude-handoff",
@@ -50,6 +52,7 @@
   "io.github.aibenyclaude-coder/kira",
   "io.github.aidevelopers2/claudeclear-mcp",
   "io.github.auroracapital/claude-ops-telegram-server",
+  "io.github.bcs-store/buyclaudeskills",
   "io.github.claude-book/mcp-server-google-forms",
   "io.github.claudeisgod/wren-presign-check",
   "io.github.clauderecallhq/recall",
@@ -75,6 +78,7 @@
   "io.github.lahma/claude-roslyn-lsp",
   "io.github.lazymac2x/claude-skill-validator",
   "io.github.lemberalla/ave-claude-code",
+  "io.github.machinebout/claude-setup-lint",
   "io.github.mcpware/claude-code-organizer",
   "io.github.minipuft/claude-prompts-mcp",
   "io.github.mohitagw15856/pm-claude-skills",
@@ -117,5 +121,5 @@
   "one.faf/claude-faf-mcp",
   "online.claudenews/claude-news"
  ],
- "updatedAt": "2026-12-13T21:09:31.780Z"
+ "updatedAt": "2026-12-20T21:09:25.668Z"
 }

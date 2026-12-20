@@ -1,14 +1,18 @@
 {
  "ids": [
   "/news/announcements",
-  "/claude-fable-and-mythos-5-2",
-  "/news/joint-statement-cryptography",
-  "/claude-haiku-5-5",
-  "/claude-opus-5-5",
-  "/news/features",
   "/news/risk-report-updates",
-  "/news/joint-statement-post-quantum-cryptography",
+  "/news/joint-statement-cryptography",
+  "/claude-fable-and-mythos-5-2",
+  "/news/features",
+  "/news/expanding-safeguards-ai-research",
+  "/news/safeguards",
+  "/news/model-hardware-standard-arm",
+  "/news/disrupting-deceptive-recruitment-russia",
   "/news/security",
+  "/news/policy-principles-embedded-evaluators",
+  "/news/policy",
+  "/news/joint-statement-post-quantum-cryptography",
   "/news/ipo-close",
   "/news/anthropic-prices-initial-public-offering",
   "/news/roadshow-launch",
@@ -22,12 +26,12 @@
   "/news/christopher-stubbs-joins-long-term-benefit-trust",
   "/news/public-benefit-fund",
   "/news/an-update-on-independent-evaluators",
-  "/news/policy",
   "/news/2026-us-midterms",
-  "/news/safeguards",
   "/news/singapore-office-opening",
   "/news/distillation-defenses",
   "/news/anthropic-cyber-mission",
+  "/claude-haiku-5-5",
+  "/claude-opus-5-5",
   "/news/2026-usage-policy-update",
   "/news/genesis-mission-commitment",
   "/news/cyber-verification-program",
@@ -37,5 +41,5 @@
   "/news/accenture-embedded-evaluation",
   "/news/life-sciences-verification-program"
  ],
- "updatedAt": "2026-12-13T21:09:28.477Z"
+ "updatedAt": "2026-12-20T21:09:19.698Z"
 }

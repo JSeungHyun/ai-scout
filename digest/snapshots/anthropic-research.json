@@ -1,24 +1,27 @@
 {
  "ids": [
-  "/research/claude-black-hole-physics",
-  "/research/investigating-vault-particles-with-claude",
-  "/research/how-researchers-use-claude",
-  "/research/agents-judgment-calls",
+  "/research/new-dwarf-planet-hidden-in-public-data",
+  "/research/economic-index-december-2026-report",
+  "/research/progress-on-flashprove",
+  "/research/economic-index-data-release-december-2026",
   "/research/acceleration-in-ai-capabilities",
   "/research/multi-agent-governance",
-  "/research/new-dwarf-planet-hidden-in-public-data",
   "/research/social-science-rct",
   "/research/measuring-capabilities-pacing-frontier",
   "/research/2026-midterms",
   "/research/wellbeing-ai-use",
   "/research/migrating-api-to-rust",
   "/research/working-with-ai",
+  "/research/claude-black-hole-physics",
   "/research/coordinated-vulnerability-disclosure-timelines",
   "/research/building-strong-safety-evaluations",
   "/research/claude-electronics-design",
   "/research/teaching-ai-to-build-scientific-models",
   "/research/components-of-agent-memory",
+  "/research/how-researchers-use-claude",
+  "/research/investigating-vault-particles-with-claude",
   "/research/provable-inference",
+  "/research/agents-judgment-calls",
   "/research/early-progress-drug-development",
   "/research/alignment-assessment-ukaisi",
   "/research/claude-scorpion-toxin-binder-design",
@@ -35,5 +38,5 @@
   "/research/project-swap",
   "/research/claude-discovers-novel-enzyme-system"
  ],
- "updatedAt": "2026-12-13T21:09:28.315Z"
+ "updatedAt": "2026-12-20T21:09:19.510Z"
 }

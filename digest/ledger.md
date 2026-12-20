@@ -7,23 +7,24 @@
 
 | 원천 | 후보 | 이런 것도 있어요 | 개념 | 마지막 수확 |
 |---|---|---|---|---|
-| cc-changelog | 24 | 0 | 0 | 2026-12-14 |
-| cc-docs-map | 26 | 0 | 0 | 2026-12-14 |
-| anthropic-engineering | 2 | 0 | 1 | 2026-12-14 |
-| anthropic-research | 8 | 0 | 2 | 2026-12-14 |
-| anthropic-news | 6 | 0 | 0 | 2026-12-14 |
-| claude-blog | 32 | 0 | 1 | 2026-12-14 |
-| plugins-official | 2 | 2 | 0 | 2026-12-14 |
-| skills | 3 | 0 | 0 | 2026-12-14 |
-| agent-sdk-ts | 22 | 0 | 0 | 2026-12-14 |
-| cc-action | 29 | 0 | 0 | 2026-12-14 |
-| anthropics-new-repos | 0 | 0 | 0 | 2026-12-14 |
-| gh-topic | 25 | 3 | 0 | 2026-12-14 |
-| awesome-cc | 14 | 2 | 0 | 2026-12-14 |
-| mcp-registry | 24 | 2 | 0 | 2026-12-14 |
-| npm | 22 | 0 | 0 | 2026-12-14 |
-| codex | 0 | 0 | 0 | 2026-12-14 |
-| gemini-cli | 0 | 0 | 0 | 2026-12-14 |
+| cc-changelog | 31 | 0 | 0 | 2026-12-21 |
+| cc-docs-map | 37 | 0 | 0 | 2026-12-21 |
+| anthropic-engineering | 2 | 0 | 1 | 2026-12-21 |
+| anthropic-research | 11 | 0 | 2 | 2026-12-21 |
+| anthropic-news | 10 | 0 | 0 | 2026-12-21 |
+| claude-blog | 48 | 0 | 1 | 2026-12-21 |
+| plugins-official | 2 | 2 | 0 | 2026-12-21 |
+| skills | 3 | 0 | 0 | 2026-12-21 |
+| agent-sdk-ts | 29 | 0 | 0 | 2026-12-21 |
+| cc-action | 29 | 0 | 0 | 2026-12-21 |
+| anthropics-new-repos | 2 | 0 | 0 | 2026-12-21 |
+| gh-topic | 26 | 3 | 0 | 2026-12-21 |
+| awesome-cc | 14 | 2 | 0 | 2026-12-21 |
+| mcp-registry | 28 | 2 | 0 | 2026-12-21 |
+| npm | 27 | 0 | 0 | 2026-12-21 |
+| codex | 0 | 0 | 0 | 2026-12-21 |
+| gemini-cli | 0 | 0 | 0 | 2026-12-21 |
+| gh-rising | 8 | 3 | 0 | 2026-12-21 |
 | web | 1 | — | 1 | 2026-12-07 |
 
 ## 원천 정리
